@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.14.1](https://github.com/modelcontextprotocol/rust-sdk/compare/rmcp-v3.14.0...rmcp-v3.14.1) - 2026-12-14
+
+### Fixed
+
+- *(transport)* release stdio buffers after large messages ([#1657](https://github.com/modelcontextprotocol/rust-sdk/pull/1657))
+- *(auth)* check the issuer of every authorization metadata URL ([#1645](https://github.com/modelcontextprotocol/rust-sdk/pull/1645))
+
+### Other
+
+- *(service)* explain how to bound server startup ([#1635](https://github.com/modelcontextprotocol/rust-sdk/pull/1635))
+
 ## [3.14.0](https://github.com/modelcontextprotocol/rust-sdk/compare/rmcp-v3.13.0...rmcp-v3.14.0) - 2026-12-14
 
 ### Added
